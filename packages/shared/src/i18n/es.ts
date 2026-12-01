@@ -2699,12 +2699,14 @@ export const es = {
   },
   "options": {
     "memoDensity": {
-      "preview": "Lista con vista previa",
+      "preview": "Tarjetas con vista previa",
       "compact": "Lista compacta"
     },
     "memoSort": {
       "updatedDesc": "Actualizadas recientemente",
+      "updatedAsc": "Actualizadas más antiguas",
       "createdDesc": "Fecha de creación",
+      "createdAsc": "Más antiguas primero",
       "titleAsc": "Título A-Z",
       "titleDesc": "Título Z-A"
     },
@@ -2762,8 +2764,10 @@ export const es = {
     "listOptions": "Opciones de lista",
     "filterTitle": "Filtro: {{label}}",
     "sortTitle": "Orden: {{label}}",
-    "previewList": "Lista con vista previa",
+    "viewTitle": "Vista: {{label}}",
+    "previewList": "Tarjetas con vista previa",
     "compactList": "Lista compacta",
+    "showDescription": "Mostrar descripción",
     "emptyTrashTitle": "Vaciar papelera. Esta acción no se puede deshacer",
     "emptyTrash": "Vaciar",
     "more": "Más",
@@ -4059,6 +4063,7 @@ export const es = {
     "descriptionPlaceholder": "Describe brevemente cuándo y cómo usar esta plantilla",
     "noteTitle": "Título predeterminado de la nota",
     "noteTitlePlaceholder": "p. ej., [Semanal] Nota sin título (dejar en blanco para usar el nombre de la plantilla)",
+    "titleVariablesHint": "Variables compatibles: {{date}}, {{date:YYYY/MM/DD}}, {{time}}, {{weekday}}, {{title}}, {{周次}}",
     "tags": "Etiquetas predefinidas",
     "tagsPlaceholder": "p. ej., trabajo, resumen (separadas por comas)",
     "content": "Contenido Markdown de la plantilla",

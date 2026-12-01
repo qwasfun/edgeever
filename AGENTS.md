@@ -24,6 +24,7 @@
 ## GitHub 协作
 
 - **回复语言**：Issue、PR 及 Review（含行内意见）遵循对方指定语言，否则使用正文或讨论的主要语言；混合或不明时默认英文，不受本地对话语言影响。
+  - **非中文 Issue / PR 中文简要说明**：查看、评审或巡检打开的非中文 Issue 或 PR 时，若尚未发过中文简要说明，单独发一条简短通俗的中文评论概括其反馈的问题/诉求或实现的功能。每个 Issue / PR 仅发一次（仅核心目标实质变化时补充），其余回复、评审意见与合并确认仍按对方语言回复。
 - **PR 评审**使用目标仓库受信任版本的规则，每轮一次性反馈。评审和验证绑定 head SHA，发布评审前复核 head。head 或影响结论的 base 变化后重新核验。
 - **PR 验证**记录命令或 Actions 链接、结果和缺口。合并默认不要求真机验证，专项验证须有对应证据。
 - **PR CI 自动重跑**：官方仓库的开放 PR 中，已获准运行的 GitHub 托管 job 若因临时 Runner、依赖下载或系统工具故障失败，等工作流结束后核对 head SHA 和 Actions 记录，无需另行确认即可重跑该 job。同一 PR、head SHA、工作流和 job 只重跑一次。产品断言失败或原因不明时先诊断。
@@ -37,6 +38,7 @@
 ## 巡检共用约定
 
 - 每轮读取本文件和 [Issue 巡检细则](docs/agent-issue-patrol.zh-CN.md) 或 [PR 巡检细则](docs/agent-pr-review.zh-CN.md)。常规写入按调用授权执行。关闭 Issue 或 PR、发布和部署须另行授权。
+- **巡检标签约定**：Issue 的 `awaiting-implementation` 表示维护者已批准自动实现（见 [Issue 巡检细则](docs/agent-issue-patrol.zh-CN.md)）；PR 的 `awaiting-merge-confirmation` 表示评审通过、等待维护者合并确认（见 [PR 巡检细则](docs/agent-pr-review.zh-CN.md)）。
 - 状态默认存于 `git rev-parse --git-common-dir` 下的 `agent-patrol/<仓库目录>/`，可由调用方指定。状态不提交，交接沿用同一目录。
 - 扫描成功才推进时间，失败项保留待重试。写入超时先查结果，状态丢失从 GitHub 历史恢复。无实质变化时只简报当前状态。
 - 各任务加独占锁，原子写入状态。工作区写入共用状态目录中的 `workspace-write.lock`，遵守调用方的本地分支约束。遇已有改动、分叉、并发修改或推送冲突时转为只读。

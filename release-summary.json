@@ -1,26 +1,17 @@
 {
-  "version": "2.35.0",
+  "version": "2.36.1",
   "changes": {
     "en-US": [
-      "Multidimensional tables now support row-level sync and chunked ZIP backups on D1 and Docker. Self-hosted servers migrate existing tables in the background. After migration, use a server version that supports shared records if you need to roll back. See #900.",
-      "Pinned notes stay at the top of the note list in every sort order.",
-      "On macOS, EdgeEver explains how to enable WeChat sharing when EdgeEver is missing from the share menu.",
-      "iOS dark mode now uses neutral colors across the app and editor.",
-      "The Web login and settings pages now link to the creator’s X profile."
+      "Refined the collapsed editor outline's right-edge hover trigger zone, pointer safe-zone bridge, and enter/exit transitions for smoother hover previews.",
+      "Removed the floating attachment writeback button in the desktop app while keeping automatic background writeback after external editing."
     ],
     "zh-CN": [
-      "多维表格在 D1 和 Docker 上支持按记录同步和分块 ZIP 备份。自托管服务升级后会在后台迁移现有表格。迁移完成后若需回滚，请使用支持共享记录的服务版本。详见 #900。",
-      "置顶笔记在所有排序方式下都显示在笔记列表顶部。",
-      "在 macOS 上，如果微信分享菜单里找不到 EdgeEver，应用会提示如何启用分享扩展。",
-      "iOS 深色模式在应用和编辑器中统一使用中性色。",
-      "Web 登录和设置页面新增开发者的 X 主页链接。"
+      "优化收起态编辑器大纲的右侧悬停触发区域、指针过渡安全区及展开/收起动效，使悬停预览更顺滑不易误触关闭。",
+      "移除桌面端右下角悬浮的附件回写状态按钮，同时保留外部编辑附件后的后台自动回写与同步。"
     ],
     "ja": [
-      "D1 と Docker で多次元テーブルのレコード単位の同期と分割 ZIP バックアップに対応しました。セルフホスト版のアップグレード後、既存のテーブルはバックグラウンドで移行されます。移行後にロールバックする場合は、共有レコード対応のサーバーバージョンを使用してください。",
-      "どの並べ替え方法でも、ピン留めしたノートが一覧の先頭に表示されるようになりました。",
-      "macOS の WeChat の共有メニューに EdgeEver が表示されないとき、共有拡張機能の有効化手順を案内します。",
-      "iOS のダークモードで、アプリとエディターにニュートラルな配色を採用しました。",
-      "Web 版のログイン画面と設定画面に開発者の X プロフィールへのリンクを追加しました。"
+      "折りたたみ時のエディターアウトラインについて、右端のホバー反応領域、ポインター安全領域、開閉トランジションを改善し、ホバープレビューをより滑らかにしました。",
+      "デスクトップ版の右下に表示されていた添付ファイル書き戻し用のフローティングボタンを削除し、外部編集後のバックグラウンド自動書き戻しは引き続き維持します。"
     ]
   }
 }

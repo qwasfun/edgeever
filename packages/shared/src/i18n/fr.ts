@@ -2699,12 +2699,14 @@ export const fr = {
   },
   options: {
     memoDensity: {
-      preview: "Liste avec aperçu",
+      preview: "Cartes avec aperçu",
       compact: "Liste compacte"
     },
     memoSort: {
       updatedDesc: "Modifiées récemment",
+      updatedAsc: "Plus anciennes modifications",
       createdDesc: "Date de création",
+      createdAsc: "Plus anciennes d'abord",
       titleAsc: "Titre A-Z",
       titleDesc: "Titre Z-A"
     },
@@ -2762,8 +2764,10 @@ export const fr = {
     listOptions: "Options de liste",
     filterTitle: "Filtre : {{label}}",
     sortTitle: "Tri : {{label}}",
-    previewList: "Liste avec aperçu",
+    viewTitle: "Vue : {{label}}",
+    previewList: "Cartes avec aperçu",
     compactList: "Liste compacte",
+    showDescription: "Afficher la description",
     emptyTrashTitle: "Vider la corbeille. Cette action est irréversible",
     emptyTrash: "Vider",
     more: "Plus",
@@ -4056,6 +4060,7 @@ export const fr = {
     descriptionPlaceholder: "Décrivez brièvement quand et comment utiliser ce modèle",
     noteTitle: "Titre de note par défaut",
     noteTitlePlaceholder: "par ex., [Hebdo] Note sans titre (laisser vide pour utiliser le nom du modèle)",
+    titleVariablesHint: "Variables prises en charge : {{date}}, {{date:YYYY/MM/DD}}, {{time}}, {{weekday}}, {{title}}, {{周次}}",
     tags: "Étiquettes prédéfinies",
     tagsPlaceholder: "par ex., travail, bilan (séparées par une virgule)",
     content: "Contenu Markdown du modèle",
