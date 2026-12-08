@@ -652,6 +652,7 @@ export const fr = {
     close: "Fermer",
     cancel: "Annuler",
     save: "Enregistrer",
+    edit: "Modifier",
     delete: "Supprimer",
     loading: "Chargement",
     back: "Retour",
@@ -799,6 +800,7 @@ export const fr = {
       saving: "Enregistrement...",
       saved: "Formulaire enregistré",
       needField: "Choisissez au moins un champ",
+      demoDisabled: "Les formulaires publics sont désactivés dans l’environnement de démonstration.",
       closed: "Ce formulaire est fermé",
       full: "Ce formulaire n'accepte plus de réponses",
       submitted: "Envoyé",
@@ -1354,6 +1356,12 @@ export const fr = {
       title: "Lancer au démarrage",
       aria: "Lancer EdgeEver au démarrage",
       requiresApproval: "Autorisez EdgeEver dans les Réglages Système pour activer cette option.",
+      saveFailed: "Impossible d'enregistrer ce paramètre."
+    },
+    menuBar: {
+      title: "Masquer automatiquement la barre de menus",
+      description: "Masque la barre de menus de la fenêtre par défaut. Utilisez le raccourci dédié (Alt + 0 par défaut) pour l'afficher ou la masquer.",
+      aria: "Masquer automatiquement la barre de menus de la fenêtre",
       saveFailed: "Impossible d'enregistrer ce paramètre."
     },
     spellcheckTitle: "Souligner les fautes d'orthographe",
@@ -2202,7 +2210,7 @@ export const fr = {
       builtin: "Agent intégré",
       builtinHint: "Utilise les services de modèles et les outils configurés ci-dessous.",
       local: "Agent local (ACP)",
-      localHint: "Se connecte à un agent local via ACP et lui accorde automatiquement un accès en lecture et écriture aux notes du compte actuel.",
+      localHint: "Se connecte à un agent local via ACP, accorde l'accès en lecture et écriture aux notes du compte actuel et alimente aussi la génération IA des plugins desktop.",
       adapter: "Agent",
       codex: "Codex",
       antigravity: "Antigravity",
@@ -2737,6 +2745,9 @@ export const fr = {
       },
       toggleSidebar: {
         label: "Afficher/masquer la barre latérale"
+      },
+      toggleMenuBar: {
+        label: "Afficher/masquer la barre de menus"
       },
       focusTitle: {
         label: "Cibler le titre de la note"
@@ -3373,6 +3384,7 @@ export const fr = {
     "publishImageAddressFailed": "Le service d’images doit être accessible depuis Internet. Les plateformes de publication ne peuvent pas lire les adresses locales ou privées.",
     "publishImageUploadFailed": "Échec de la lecture ou du téléversement de l’image. Vérifiez l’image et le service d’images, puis réessayez la copie.",
     "publishImageRenderFailed": "Échec du rendu du diagramme. Vérifiez le code Mermaid et réessayez la copie.",
+    "publishImageDemoDisabled": "L’hébergement public d’images intégré est désactivé dans l’environnement de démonstration.",
     outline: "Plan",
     showOutline: "Afficher le plan",
     hideOutline: "Masquer le plan",
@@ -3575,7 +3587,9 @@ export const fr = {
     passwordRateLimited: "Trop de tentatives. Veuillez réessayer plus tard.",
     showUpdatedAt: "Afficher la date de dernière modification",
     showBranding: "Afficher la marque EdgeEver",
-    publishedWith: "Publié avec EdgeEver",
+    publishedWith: "Propulsé par EdgeEver",
+    independentHostingNotice: "Contenu hébergé de manière indépendante par ce site",
+    demoDisabled: "Le partage public est désactivé dans l’environnement de démonstration.",
     readOnly: "Partage en lecture seule",
     publicLoading: "Chargement de la note partagée…",
     publicUpdated: "Modifiée {{time}}",
@@ -3899,6 +3913,11 @@ export const fr = {
     resetPassword: "Réinitialiser le mot de passe",
     resetTitle: "Réinitialiser le mot de passe pour {{username}}",
     resetDescription: "Les autres sessions de ce compte seront révoquées après la réinitialisation.",
+    deleteTitle: "Supprimer le membre {{username}}",
+    deleteDescription: "La suppression de ce compte révoquera immédiatement toutes ses sessions et supprimera définitivement son espace de travail personnel, ses notes, carnets, étiquettes, partages et pièces jointes. Cette action est irréversible.",
+    deleteConfirmAction: "Supprimer le compte définitivement",
+    deleting: "Suppression...",
+    deleteFailed: "Échec de la suppression du compte membre. Veuillez réessayer.",
     enabled: "Activé",
     disabled: "Désactivé",
     failed: "L'opération sur le compte a échoué. Vérifiez votre saisie et réessayez.",

@@ -38,6 +38,13 @@ interface DesktopLoginItemState {
   error?: "invalid" | "saveFailed";
 }
 
+interface DesktopMenuBarState {
+  supported: boolean;
+  autoHideMenuBar: boolean;
+  toggleShortcut?: import("@/lib/app-helpers").ShortcutBinding;
+  error?: "invalid" | "saveFailed";
+}
+
 /** A main-window sync result for the note shown in a note window. */
 interface DesktopNoteWindowSyncUpdate {
   failed: number;
@@ -119,6 +126,11 @@ interface EdgeEverDesktopBridge {
   setScreenshotShortcut(binding: DesktopGlobalShortcutBinding | null): Promise<DesktopGlobalShortcutState>;
   loginItem(): Promise<DesktopLoginItemState | null>;
   setLoginItem(patch: { openAtLogin?: boolean; launchMode?: "window" | "tray" }): Promise<DesktopLoginItemState | null>;
+  menuBar?(): Promise<DesktopMenuBarState | null>;
+  setMenuBar?(patch: {
+    autoHideMenuBar?: boolean;
+    toggleShortcut?: import("@/lib/app-helpers").ShortcutBinding;
+  }): Promise<DesktopMenuBarState | null>;
   captureGlobalShortcut(capturing: boolean): Promise<boolean>;
   setAccountScope(accountId: string | null): Promise<{ ready: true; scope: string }>;
   updateStatus(): Promise<DesktopUpdateStatus>;
@@ -279,6 +291,7 @@ interface EdgeEverDesktopBridge {
     path?: string;
     sessionKey?: string;
     noteAccess?: boolean;
+    allowPermissions?: boolean;
   }): Promise<{ ready: boolean }>;
   promptAcp?(input: {
     adapterId: "codex" | "claudeCode" | "antigravity" | "openClaw" | "hermesAgent" | "grokBuild" | "deepseekHarness" | "piAgent" | "workbuddyCn" | "workbuddyIntl" | "codebuddy";
@@ -289,6 +302,7 @@ interface EdgeEverDesktopBridge {
     sessionKey?: string;
     attachments?: Array<{ filename: string; mediaType: string; dataBase64: string }>;
     noteAccess?: boolean;
+    allowPermissions?: boolean;
   }): Promise<{ requestId: string; rejectedAttachments?: Array<{ filename: string; reason: string }> }>;
   cancelAcp?(requestId: string): Promise<{ ok: true }>;
   onAcpEvent?(callback: (event:
